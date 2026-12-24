@@ -1,0 +1,16 @@
+# macOS & Editor metadata
+.DS_Store
+.vscode/
+.idea/
+BSB_LAN/.theia/
+
+# Arduino / ESP32 build outputs & OTA binaries
+BSB_LAN/build/
+*.bin
+*.elf
+*.map
+
+# Local backups
+*.bak*
+*.backup
+*_backup
